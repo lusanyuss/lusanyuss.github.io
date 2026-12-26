@@ -1,0 +1,20 @@
+:root {color-scheme: light dark; --bg:#f8f1e4; --paper:#fffefa; --ink:#302118; --link:#874005; --edge:#eadac1; --gold:#ffbd50}
+* {box-sizing:border-box}
+body {margin:0 auto; padding:24px 16px 64px; max-width:760px; background:var(--bg); color:var(--ink); font:1.08rem/1.67 system-ui,sans-serif; overflow-wrap:anywhere}
+header, main {padding:clamp(18px,5vw,42px)}
+header {border-radius:24px 24px 0 0; color:#fff; background:#302118}
+strong {display:block; font-size:1.8rem; letter-spacing:-.04em; margin-bottom:12px}
+nav, footer {display:flex; gap:4px 14px; flex-wrap:wrap}
+a {display:inline-flex; align-items:center; min-height:44px; color:var(--link); text-underline-offset:4px}
+nav a {color:#fff4df; font-size:1rem}
+a:focus-visible {outline:3px solid currentColor; outline-offset:2px}
+[aria-current] {color:var(--gold); font-weight:700}
+main {border-radius:0 0 24px 24px; background:var(--paper); border-top:6px solid var(--gold)}
+h1 {font-size:clamp(1.75rem,6vw,2.4rem); line-height:1.15; margin:0 0 8px; letter-spacing:-.02em}
+small {color:var(--link); font-variant-numeric:tabular-nums}
+p {margin:1.25em 0}
+aside {border-block:1px dashed var(--edge); padding-block:16px; font-size:1rem}
+footer {margin-top:16px; font-weight:700}
+@media (prefers-color-scheme:dark) {
+  :root {--bg:#191614; --ink:#fff7ec; --paper:#27221e; --edge:#856c52; --link:#ffca73}
+}
